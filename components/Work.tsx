@@ -17,23 +17,52 @@ interface WorkExperience {
 
 const experiences: WorkExperience[] = [
   {
-    title: "Incomming Co-op Developer",
-    company: "Government of Ontario",
-    startDate: "Jan 2026",
-    endDate: "Present (Apr 2026)",
+    title: "Software Developer Co-op",
+    company: "Ontario Public Service",
+    startDate: "Sep 2026",
+    endDate: "Present",
     description: [
-      "Will be joining the Quality Assurance Services team as a Developer in the Enterprise Applications Branch, supporting the Treasury Board of Canada Secretariat under the Ministry of Public and Business Service Delivery and Procurement (MPBSDP).",
+      "Returned for a second software development co-op, building enhancements to an enterprise application that supports province-wide agency oversight and review.",
+      "Own features across multiple review workflows in ASP.NET Core, C#, and Razor, turning business requirements into maintainable application functionality.",
+      "Create interactive prototypes to validate proposed functionality with stakeholders before development.",
+      "Incorporate AODA and WCAG 2.1 accessibility considerations into development, including an internal VS Code prototype that helps .NET developers catch accessibility issues earlier. It is a working prototype, not a released product.",
+      "Support User Acceptance Testing, defect resolution, and iterative improvements.",
     ],
   },
   {
-    title: "VP of Backend",
+    title: "VP of Tech",
     company: "Hack Canada",
     startDate: "Sep 2025",
     endDate: "Present",
     description: [
-      "Led backend engineering strategy and architecture, ensuring scalable, secure, and high-performance systems.",
-      "Migrated legacy backend infrastructure to modern platforms, overseeing DNS, database, and core system configurations",
-      "Oversaw API design, infrastructure optimization, and seamless integration with frontend and third-party platforms.",
+      "Guide architecture across full-stack applications, backend services, and cloud infrastructure.",
+      "Oversee Proteus and Daedalus, the organizer and participant platforms for applications, registration, QR check-in, communications, and event operations.",
+      "Lead infrastructure modernization, database architecture, API design, authentication, and third-party integrations.",
+      "Coordinate engineering priorities, development practices, and deployment workflows across the technology team.",
+      "Support hackathon operations that have drawn over 800 applications and about 400 in-person participants.",
+    ],
+  },
+  {
+    title: "Vice President",
+    company: "AWS Student Builder Group, Sheridan College",
+    startDate: "Jan 2026",
+    endDate: "Present",
+    description: [
+      "Help lead Sheridan's AWS Student Builder Group, now 700+ members, with a six-person executive team.",
+      "Delivered 7+ hands-on workshops across 20+ AWS services, reaching 300+ students.",
+      "Helped organize AWS Student Community Day, connecting students with cloud practitioners.",
+    ],
+  },
+  {
+    title: "Software Developer Co-op",
+    company: "Ontario Public Service",
+    startDate: "Jan 2026",
+    endDate: "May 2026",
+    description: [
+      "Contributed to quality assurance for enterprise applications supporting Ontario government operations.",
+      "Performed functional, regression, and User Acceptance Testing against business requirements.",
+      "Investigated defects, documented reproducible findings, and worked with developers to validate fixes.",
+      "Supported accessibility, reliability, and delivery inside a structured enterprise development process.",
     ],
   },
   {
@@ -42,75 +71,59 @@ const experiences: WorkExperience[] = [
     startDate: "May 2025",
     endDate: "Aug 2025",
     description: [
-      "Spearheaded the development of 3 key features for a client-facing application, improving user engagement by 25%.",
-      "Collaborated with a team of 5 developers to resolve 50+ bug reports, ensuring timely product releases and a 98% bug-free production environment.",
-      "Played a key role in automating deployment processes using CI/CD pipelines, reducing deployment time by 30%.",
+      "Built Shopify and Square POS integrations that automate reconciliation and cut repetitive manual data entry.",
+      "Developed backend API workflows for data synchronization and third-party service integration.",
+      "Created React dashboards for integration activity and operational visibility, plus SendGrid notification workflows.",
+      "Contributed to unit, integration, and API testing, and resolved 15+ critical application defects.",
     ],
   },
   {
     title: "Cloud Automation Engineer",
-    company: "Confidential (Remote)",
+    company: "Automation Platform",
     startDate: "Sep 2024",
-    endDate: "Present",
+    endDate: "Nov 2025",
     description: [
-      "Built a cloud-native automation platform (Node.js, Redis, AWS) handling 4M+ database operations with 99.9288% uptime",
-      "Applied Redis caching, async queues, and circuit breakers for fault tolerance under heavy load",
-      "Set up real-time monitoring and alerting with AWS CloudWatch, improving reliability and system visibility",
+      "Built and ran a distributed automation platform for high-volume, time-sensitive workflows on AWS.",
+      "Event-driven processing with Redis Pub/Sub, about 200 concurrent workers, PostgreSQL, and real-time WebSockets, handling millions of database operations.",
+      "Cut end-to-end execution from 2–2.5 seconds to about 0.8–1.2 seconds.",
+      "Kept availability above 99.9% with health checks, retries, circuit breakers, and duplicate-execution guards.",
     ],
   },
   {
     title: "Backend Executive",
-    company: "UofTHacks - University of Toronto",
+    company: "UofTHacks — University of Toronto",
     startDate: "May 2025",
     endDate: "Sep 2025",
     description: [
-      "Migrated backend infrastructure from JavaScript to TypeScript, improving maintainability and scalability by 18%.",
-      "Designed multiple RESTful API endpoints, reducing response times by up to 40%. Integrated OpenAPI documentation, streamlining developer onboarding and reducing errors by 30%.",
-      "Revamped user and admin dashboards with a modern UI/UX design, introducing real-time analytics and notifications. Strengthened system security with JWT authentication and role-based access controls.",
+      "Migrated backend functionality from JavaScript to TypeScript to improve type safety and maintainability.",
+      "Designed and optimized RESTful API endpoints, reducing response times by up to 40%.",
+      "Integrated OpenAPI documentation, streamlining developer onboarding and reducing integration errors by 30%.",
+      "Contributed to participant and admin dashboards, including analytics, reporting, and notifications.",
+      "Supported JWT authentication and role-based access controls.",
     ],
   },
   {
     title: "Backend Developer",
     company: "Zeuty",
-    startDate: "Mar 2024",
+    startDate: "May 2024",
     endDate: "Jan 2025",
     description: [
-      "Built scalable backend solutions using Express.js and TypeScript, supporting onboarding of 4k+ users.",
-      "Designed a PostgreSQL schema with 12 tables and optimized database queries, improving data retrieval speed by 30%.",
-      "Created reusable utility functions, reducing code duplication by 600–650 lines. Configured an email server to integrate transactional emails, improving communication efficiency.",
+      "Developed backend services for a platform supporting over 4,000 users, using Node.js, Express.js, and TypeScript.",
+      "Contributed to normalized PostgreSQL schema design and optimized SQL queries, improving retrieval performance by about 30%.",
+      "Built 80+ reusable backend utilities and refactored shared logic to cut duplication and improve maintainability.",
+      "Documented APIs with OpenAPI to make integration and collaboration easier.",
     ],
   },
   {
-    title: "Full Stack Executive",
+    title: "Full-Stack Executive",
     company: "Hackathons Canada",
     startDate: "Jul 2024",
     endDate: "Mar 2025",
     description: [
-      "Contributed to the design and development of user-friendly interfaces for the hacker dashboard, focusing on responsive layouts and modern design principles to enhance accessibility across devices.",
-      "Assisted with implementing backend features for the admin dashboard, including real-time analytics and event management tools, while optimizing database queries and integrating secure APIs.",
-      "Supported the management of hackathon logistics, including participant registration, team formation, and event scheduling, ensuring smooth event execution.",
-    ],
-  },
-  {
-    title: "Full Stack Developer",
-    company: "Ashapuri Fireworks",
-    startDate: "Sep 2023",
-    endDate: "Oct 2023",
-    description: [
-      "Developed a product catalog website showcasing over 300 fireworks with detailed descriptions.",
-      "Created a custom WhatsApp bot for seamless product management via messages using web scraping techniques.",
-      "Enhanced online presence through strategic SEO implementation and Google Maps integration. Optimized website performance using Google Search Console and Bing Search Console for better search engine rankings.",
-    ],
-  },
-  {
-    title: "Full Stack Developer",
-    company: "Mirror Institute",
-    startDate: "Aug 2022",
-    endDate: "Feb 2023",
-    description: [
-      "Developed a Student Management System for a K–12 institute, improving communication between staff and parents.",
-      "Built custom calendar UI for attendance tracking and dashboards with role-based access for parents and faculty.",
-      "Implemented SMS alerts for absences and test results, improving parent engagement. Streamlined administrative tasks with Excel import/export functionality for data management.",
+      "Developed responsive participant dashboards and application interfaces.",
+      "Implemented backend functionality for administrative tools, event analytics, and participant management.",
+      "Contributed to database optimization and secure API integrations.",
+      "Supported registration, team formation, scheduling, and live hackathon operations.",
     ],
   },
 ];
@@ -183,10 +196,8 @@ const WorkItem = ({
 
   return (
     <div className={`relative pl-8 md:pl-12 ${!isLast ? "pb-12" : ""}`}>
-      {/* Timeline line - reveals on scroll */}
       {!isLast && <TimelineLine />}
 
-      {/* Timeline dot with animation */}
       <div className="absolute left-0 top-1 transform -translate-x-1/2 z-10">
         <OpacityAnimatedElement delay={0.2}>
           <div
@@ -199,7 +210,6 @@ const WorkItem = ({
         </OpacityAnimatedElement>
       </div>
 
-      {/* Date badge with scroll animation */}
       <div className="mb-3">
         <SlideInText onScroll={true} delay={0.1}>
           <span className="inline-flex items-center gap-2 text-primary font-bold text-sm md:text-base">
@@ -217,7 +227,6 @@ const WorkItem = ({
         </SlideInText>
       </div>
 
-      {/* Position & Company */}
       <h1 className="font-poppins text-secondary text-2xl md:text-3xl font-bold mb-1">
         <SlideInText onScroll={true} delay={0.2}>
           {title}
@@ -230,7 +239,6 @@ const WorkItem = ({
         </SlideInText>
       </h2>
 
-      {/* Description bullets - bullets now animate with text */}
       <div className="space-y-3">
         {description.map((item, index) => (
           <div key={index} className="flex gap-3 items-start">

@@ -25,15 +25,15 @@ const Home = () => {
               </h1>
             </div>
             <div className="font-moda h-full relative">
-              <div className="text-primary w-4/5 md:w-11/12  h-full drop-shadow-[4px_0px_0_rgba(236,243,245,1)]">
+              <div className="text-primary w-full md:w-11/12 h-full drop-shadow-[4px_0px_0_rgba(236,243,245,1)]">
                 <h1 className="text-5xl md:text-7xl">
                   <PositionAnimatedText delay={baseDelay + 2.4}>
-                    UI/UX &
+                    Software
                   </PositionAnimatedText>
                 </h1>
-                <h1 className="text-8xl lg:text-9xl">
+                <h1 className="text-[clamp(3.25rem,15vw,6rem)]">
                   <PositionAnimatedText delay={baseDelay + 2.8}>
-                    Full Stack Dev
+                    Developer
                   </PositionAnimatedText>
                 </h1>
               </div>
@@ -41,7 +41,7 @@ const Home = () => {
             <div>
               <h1 className="text-xs md:text-sm lg:text-base font-light">
                 <PositionAnimatedText delay={baseDelay + 3.2} type="small">
-                  Turning ideas into impactful solutions
+                  Curious about how things work, and how to make them easier.
                 </PositionAnimatedText>
               </h1>
             </div>
@@ -50,11 +50,7 @@ const Home = () => {
             <div className="w-1/3"></div>
             <p className="text-primary text-sm md:text-base font-medium text-right font-poppins">
               <SlideInText delay={baseDelay + 3.8}>
-                Passionate Full Stack Developer and Hackathon Enthusiast based
-                in Canada with over 4+ years of experience in building scalable
-                web applications and mentoring future innovators. I thrive at
-                the intersection of creativity and technology, crafting
-                solutions that inspire.
+                I like taking messy workflows and making them simpler.
               </SlideInText>
             </p>
           </div>

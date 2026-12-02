@@ -4,7 +4,8 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Sohel Shekh - Personal Portfolio",
     short_name: "Sohel Shekh",
-    description: "Freelance Full Stack Web Developer",
+    description:
+      "Software Developer focused on full-stack development, backend engineering, and cloud infrastructure.",
     start_url: "/",
     display: "standalone",
     background_color: "#fff",

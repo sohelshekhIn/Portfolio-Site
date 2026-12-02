@@ -12,6 +12,8 @@
 /.next/
 /out/
 
+CONTEXT.md
+
 # production
 /build
 
