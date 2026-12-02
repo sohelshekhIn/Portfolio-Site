@@ -7,10 +7,12 @@ import Hackathons from "@/components/Hackathons";
 
 export const metadata: Metadata = {
   title: "Sohel Shekh - Portfolio",
-  description: "Freelance Full Stack Web Developer (Open to work)",
+  description:
+    "Software Developer focused on full-stack development, backend engineering, and cloud infrastructure.",
   openGraph: {
     title: "Sohel Shekh - Portfolio",
-    description: "Freelance Full Stack Web Developer (Open to work)",
+    description:
+      "Software Developer focused on full-stack development, backend engineering, and cloud infrastructure.",
     url: "https://sohel.tech",
     type: "website",
     images: [
@@ -25,8 +27,8 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Sohel Shekh - Portfolio",
-    description: "Freelance Full Stack Web Developer (Open to work)",
-
+    description:
+      "Software Developer focused on full-stack development, backend engineering, and cloud infrastructure.",
     images: ["https://sohel.tech/og-bg.png"],
   },
 };
