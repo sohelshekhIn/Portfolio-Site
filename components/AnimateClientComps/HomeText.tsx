@@ -94,7 +94,11 @@ const PositionAnimatedText = ({
             variants={container}
             initial="hidden"
             animate={onScroll ? controls : "visible"}
-            className={type === "small" ? "mr-1 md:mr-2" : "mr-3 md:mr-7"}
+            className={
+              type === "small"
+                ? "mr-1 whitespace-nowrap md:mr-2"
+                : "mr-3 whitespace-nowrap md:mr-7"
+            }
           >
             {word.split("").map((letter, index) => (
               <motion.span
